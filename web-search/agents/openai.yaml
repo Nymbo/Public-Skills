@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Search"
+  short_description: "Search and fetch web pages"
+  default_prompt: "Use $web-search to find current sources and fetch the most relevant page."

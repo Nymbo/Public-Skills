@@ -1,0 +1,4 @@
+interface:
+  display_name: "HF Inference"
+  short_description: "Generate HF images and videos."
+  default_prompt: "Generate media with Hugging Face serverless inference."

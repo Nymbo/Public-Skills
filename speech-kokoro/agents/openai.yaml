@@ -1,0 +1,4 @@
+interface:
+  display_name: "Speech Kokoro"
+  short_description: "Generate local Kokoro speech audio."
+  default_prompt: "Generate speech with Kokoro."
